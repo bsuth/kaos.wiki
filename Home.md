@@ -6,7 +6,7 @@ Welcome to the kaos wiki!
 ```
 
 ## Game API
-* `enter(gameName)` - run the game with gamemode.
+* `enter(gameName)` - run the game with gamemode with name gameName.
   * gameName should be one of the following strings: 'Timed', 'Spin2Win', or 'Collector'. 
 * `leave()` - clean up event listeners and classes for the game.
 * `restart()` - restart the game.
