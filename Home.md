@@ -1,6 +1,6 @@
 Welcome to the kaos wiki!
 
-Enable the git hooks
+## Developers
 ```bash
     git config core.hooksPath hooks
 ```
