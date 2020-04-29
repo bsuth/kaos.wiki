@@ -11,4 +11,4 @@ Welcome to the kaos wiki!
 * `leave()` - clean up event listeners and classes for the game.
 * `restart()` - restart the game.
 * `pause()` - Pause if running, resume if paused.
-* `getScore()` - property to access the player's score.
+* `getScore()` - get the player's score.
