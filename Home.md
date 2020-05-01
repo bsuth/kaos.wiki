@@ -1,9 +1,15 @@
 Welcome to the kaos wiki!
 
 ## Developers
-```bash
+* Install
+  ```bash
+    npm ci
+  ```
+
+* Git Hooks
+  ```bash
     git config core.hooksPath hooks
-```
+  ```
 
 ## Game API
 * `enter(gameName)` - run the game with gamemode with name gameName.
