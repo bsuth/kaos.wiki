@@ -18,3 +18,17 @@ Welcome to the kaos wiki!
 * `restart()` - restart the game.
 * `pause()` - Pause if running, resume if paused.
 * `getScore()` - get the player's score.
+
+## Remote 
+```js
+debuggingdevServer: {
+    contentBase: path.join(__dirname, data.dist),
+    compress: true,
+    disableHostCheck: true, // Add this line
+    port: 9000
+}
+```
+Then run ngrok
+```bash
+ngrok http 9000
+```
