@@ -19,7 +19,7 @@ Welcome to the kaos wiki!
 * `pause()` - Pause if running, resume if paused.
 * `getScore()` - get the player's score.
 
-## Remote 
+## Remote Debugging
 ```js
 debuggingdevServer: {
     contentBase: path.join(__dirname, data.dist),
